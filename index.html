@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SafeWalk | Campus Safety App</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, sans-serif;
+        background: #f2f4f8;
+        color: #333;
+    }
+
+    header {
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        color: white;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 36px;
+        margin-bottom: 10px;
+    }
+
+    header p {
+        font-size: 16px;
+        opacity: 0.9;
+    }
+
+    section {
+        padding: 30px 20px;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    h2 {
+        color: #1e3c72;
+        margin-bottom: 15px;
+    }
+
+    .card {
+        background: white;
+        border-radius: 12px;
+        padding: 20px;
+        margin-bottom: 25px;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+        transition: transform 0.2s;
+    }
+
+    .card:hover {
+        transform: translateY(-4px);
+    }
+
+    label {
+        font-weight: 600;
+    }
+
+    input, textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 6px;
+        margin-bottom: 15px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+    }
+
+    button {
+        background: #1e3c72;
+        color: white;
+        padding: 12px 18px;
+        border: none;
+        border-radius: 8px;
+        font-size: 15px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #16305c;
+    }
+
+    .sos-section {
+        background: #ffeaea;
+        border: 2px solid #e74c3c;
+    }
+
+    .sos-btn {
+        background: #e74c3c;
+        width: 100%;
+        font-size: 18px;
+        padding: 15px;
+        margin-top: 10px;
+    }
+
+    .sos-btn:hover {
+        background: #c0392b;
+    }
+
+    ul {
+        padding-left: 20px;
+    }
+
+    ul li {
+        margin-bottom: 8px;
+    }
+
+    footer {
+        background: #1e3c72;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    .icon {
+        font-size: 20px;
+        margin-right: 6px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🚶‍♀️ SafeWalk</h1>
+    <p>Your Campus Safety Companion | Walk with Confidence</p>
+</header>
+
+<section>
+    <h2>🚩 Report Unsafe Area</h2>
+    <div class="card">
+        <label>📍 Location</label>
+        <input type="text" placeholder="e.g. Dark pathway near Library">
+
+        <label>📝 Description</label>
+        <textarea rows="4" placeholder="Describe the safety issue clearly"></textarea>
+
+        <label>🖼 Upload Image (Optional)</label>
+        <input type="file" accept="image/*">
+
+        <button>Submit Report</button>
+    </div>
+</section>
+
+<section>
+    <h2>🆘 Emergency SOS</h2>
+    <div class="card sos-section">
+        <p><strong>Feeling unsafe?</strong> Tap the SOS button below to immediately call UTM Security.</p>
+        <a href="tel:+6075333013">
+            <button class="sos-btn">📞 CALL UTM SECURITY</button>
+        </a>
+    </div>
+</section>
+
+<section>
+    <h2>🛡 Safety Tips</h2>
+    <div class="card">
+        <ul>
+            <li>Stay in well-lit areas at night</li>
+            <li>Walk with friends whenever possible</li>
+            <li>Limit phone usage while walking</li>
+            <li>Inform someone before walking alone</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>📞 Emergency Contacts</h2>
+    <div class="card">
+        <p><strong>UTM Security:</strong> +607-533 3013</p>
+        <p><strong>Police:</strong> 999</p>
+        <p><strong>Ambulance:</strong> 999</p>
+    </div>
+</section>
+
+<section>
+    <h2>ℹ Campus Safety Awareness</h2>
+    <div class="card">
+        <p>
+            A safe campus is a shared responsibility.  
+            Reporting unsafe areas helps authorities respond faster and ensures a safer environment for all students.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>Supporting SDG 11: Sustainable Cities & Communities</p>
+</footer>
+
+</body>
+</html>
